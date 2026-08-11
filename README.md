@@ -14,7 +14,7 @@
   <a href="https://github.com/navapbc/template-application-nextjs/issues">
     <img src="https://img.shields.io/github/commit-activity/m/navapbc/template-application-nextjs" alt="git commit activity" />
   </a>
-  <a href="https://github.com/navapbc/template-application-nextjs/repos/">
+  <a href="https://github.com/navapbc/template-application-nextjs/releases">
     <img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/navapbc/template-application-nextjs/total">
   </a>
 </h4>
